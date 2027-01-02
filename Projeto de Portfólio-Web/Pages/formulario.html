@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | João Domingos, Front-end Developer</title>
+    <meta name="description" content="Fale com João Domingos, front-end developer em Luanda.">
+    <meta name="author" content="João Domingos">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto | João Domingos">
+    <meta property="og:description" content="Fale com João Domingos, front-end developer em Luanda.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsividad.css">
+    <style>
+        .span-required {
+            display: none;
+            color: #b91c1c;
+        }
+
+        :focus-visible {
+            outline: 3px solid #1d4ed8;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <h1>Entre em contacto</h1>
+        <p>Todos os campos são obrigatórios.</p>
+        <form id="form" method="POST" action="https://formspree.io/f/">
+            <div>
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" class="requerid" autocomplete="name" required minlength="3"
+                    aria-describedby="ajuda-nome erro-nome">
+                <!-- <small id="ajuda-nome">Mínimo de 3 caracteres.</small> -->
+                <span class="span-required" id="erro-nome" role="alert">
+                    Escreva um nome com pelo menos 3 caracteres.
+                </span>
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" class="requerid" autocomplete="email" required
+                    aria-describedby="ajuda-email erro-email">
+                <!-- <small id="ajuda-email">Exemplo: </small> -->
+                <span class="span-required" id="erro-email" role="alert">
+                    Introduza um email válido.Ex.:nome@dominio.com
+                </span>
+            </div>
+            <div>
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" class="requerid" rows="5" required minlength="9"
+                    aria-describedby="ajuda-mensagem erro-mensagem"></textarea>
+                <!-- <small id="ajuda-mensagem">Mínimo de 9 caracteres.</small> -->
+                <span class="span-required" id="erro-mensagem" role="alert">
+                    Escreva uma mensagem com pelo menos 9 caracteres.
+                </span>
+            </div>
+            <button type="submit">Enviar mensagem</button>
+        </form>
+    </main>
+    <script src="../JavaScript/script.js" defer></script>
+</body>
+</html>

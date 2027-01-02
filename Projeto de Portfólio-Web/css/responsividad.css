@@ -1,0 +1,216 @@
+/* Mobile 
+--------------------*/
+
+@media (max-width:767px) {
+    .header-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.620rem;
+    }
+
+    .nav ul li:nth-child(5) {
+        border: none;
+        display: block;
+    }
+
+    .nav ul li:nth-child(6) {
+        display: none;
+    }
+
+    .content p {
+        font-size: 0.93rem;
+    }
+
+    .content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+    }
+
+    /* seção sobre */
+
+    .section-sobre {
+        display: flex;
+        flex-direction: column;
+        padding-top: 100px;
+        padding-bottom: 70px;
+    }
+
+    .desc-sobre {
+        margin: 0.75rem 0;
+    }
+
+    .container-grid {
+        display: flex;
+        flex-direction: column;
+        justify-content: right;
+        gap: 1.25rem;
+    }
+
+    /* Tecnologias e Ferramentas */
+
+    .card-tecnologia p,
+    .estado {
+        font-size: 1rem;
+    }
+
+    .estado {
+        margin-top: 2rem;
+    }
+
+    /* Estilizando a secção dos projetos */
+
+    .projeto-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 1.625rem;
+    }
+
+    .card-projeto {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .primeiro .nomeestado-projeto {
+        display: block;
+    }
+
+    .primeiro h2 {
+        margin: 10px 0;
+    }
+    .segundo {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .foto {
+        width: 100%;
+        aspect-ratio: 16/7;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* Estilizando o contato */
+
+    .section-contato {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* estilizando o footer/Rodapé */
+    .footer-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    small {
+        text-align: center;
+    }
+
+}
+
+/* Tablet  */
+
+@media screen and (min-width:768px) and (max-width:1023px) {
+
+    .nav ul li:nth-child(5) {
+        display: none;
+    }
+
+    .nav ul li:nth-child(6) {
+        border: 1px solid var(--color-accent);
+        border-radius: var(--radius-md);
+        padding: 5px 10px;
+    }
+
+    /* sobre */
+    .section-sobre {
+        display: flex;
+        flex-direction: column;
+        padding: 100px 0;
+    }
+
+    .descricacao-curta {
+        font-size: 1.3rem;
+    }
+
+    .descricacao-longa {
+        font-size: 1.2rem;
+    }
+
+    .card-grid p {
+        max-width: 350px;
+        font-size: 0.93rem;
+    }
+
+    /* Tecnoligias  */
+
+    .posicao-card {
+        font-size: 1rem;
+    }
+
+    .card-tecnologia ul li {
+        padding: 8px;
+    }
+
+    .estado {
+        font-size: 1rem;
+    }
+
+    /* projetos */
+    .projeto-grid {
+        display: flex;
+        gap: 1.625rem;
+
+    }
+
+    .card-projeto {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .desc-projeto {
+        max-width: 100%;
+        line-height: 1.6;
+        padding-block: 2rem;
+    }
+
+    .desc-projeto p {
+        font-size: 1.2rem;
+        color: var(--color-text);
+    }
+
+    .prazo-projeto p {
+        color: var(--color-muted);
+    }
+
+    .segundo {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .foto {
+        width: 100%;
+        aspect-ratio: 16/6;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .content-left p {
+        font-size: 1rem
+    }
+
+    /* Formulario */
+    .span-required {
+        font-size: 1rem;
+    }
+
+    /* footer */
+    small {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+}
